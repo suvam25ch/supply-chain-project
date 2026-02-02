@@ -1,0 +1,1 @@
+SELECT order_id, DATEDIFF(delivery_date, dispatch_date) AS delivery_days FROM delivery;

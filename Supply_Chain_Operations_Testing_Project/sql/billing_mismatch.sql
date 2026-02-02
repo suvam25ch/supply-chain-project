@@ -1,0 +1,1 @@
+SELECT d.order_id FROM delivery d LEFT JOIN billing b ON d.order_id=b.order_id WHERE b.billing_status!='Completed';
